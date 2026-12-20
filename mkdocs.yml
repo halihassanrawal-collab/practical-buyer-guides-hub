@@ -1,0 +1,10 @@
+site_name: Practical Buyer Guides
+site_description: Plain-English buying guides for teamwear, workwear, saddlery and everyday money questions.
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Custom Basketball Jerseys Australia: custom-basketball-jerseys-australia.md
+  - Custom Work Jackets With a Logo: custom-work-jackets-with-logo.md
+  - California Paternity Leave: california-paternity-leave.md
+  - Custom Western Saddles: custom-western-saddles.md
